@@ -12,8 +12,6 @@
 
 Frequencies is a stylish internet radio player that is simple on the surface, but built on a powerful framework which allows for a lot of room for customization and options. It sets out to provide a rich, unified, modern day feature set for making listening to the radio as user friendly as streaming on Spotify, but more flexible than most other radio streaming applications.
 
-# Check out the [user submitted collection of stations! ❤️](https://frequencies.ifeellikechickn2nite.chatgpt.site/collection)
-
 <img width="1467" height="1002" alt="Screenshot_20261018_180759" src="https://github.com/user-attachments/assets/7bd413d3-6757-4e50-8177-2051f3a7b88f" />
 
 <img width="2050" height="1210" alt="Screenshot_20261018_182323" src="https://github.com/user-attachments/assets/74c1b429-1816-4be7-bbb5-514887035fef" />
