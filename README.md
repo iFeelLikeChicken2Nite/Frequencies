@@ -1,5 +1,5 @@
 # Frequencies
-## A modern, stylish internet radio player for Linux, macOS, Android, and Windows. Simple, yet powerful. Decline the algorithm, and rediscover radio.
+## A modern, stylish internet radio player for Linux, macOS, Android, and Windows. Simple, yet powerful. Decline the algorithm, and rediscover radio. (unfortunately, the project is currently on hold until I find a place to live that is not my car, sorry about that! it's in a pretty good place right now, but Android Auto is a little bit buggy. once I'm done with the homeless phase of my life I'll get back to pushing regular updates)
 
 # Install version 204 for [Windows 🪟](https://github.com/iFeelLikeChicken2Nite/frequencies-releases/releases/download/build-204/Frequencies-Setup.exe) 
 # Install Appimage version 204 for [Linux 🐧](https://github.com/iFeelLikeChicken2Nite/frequencies-releases/releases/download/build-204/Frequencies-x86_64.AppImage)
